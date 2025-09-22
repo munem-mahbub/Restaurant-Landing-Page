@@ -1,0 +1,454 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 1707px;
+    display: flex;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+/* Header Section */
+.header-items{
+    display: flex;
+    gap: 258px;
+    justify-content: center;
+    align-items: center;
+}
+.header-logo img{
+    width: 200px;
+    height: 129px;
+    margin-top: 17px;
+}
+.header-menu-items{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-around;
+    gap: 60px;
+    margin-top: 38px;
+}
+.kitchen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.teste{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.recipes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.blog{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.kitchen-text a{
+    font-size: 32px;
+    color: #797575;
+}
+.teste-text a{
+    font-size: 32px;
+    color: #797575;
+}
+.recipes-text a{
+    font-size: 32px;
+    color: #797575;
+}
+.blog-text a{
+    font-size: 32px;
+    color: #797575;
+}
+.contact-text a{
+    font-size: 32px;
+    color: #797575;
+}
+.phone-button{
+    display: flex;
+    width: 327px ;
+    height: 82px;
+    background-color: #FF6624;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+}
+.phone-button-img img{
+    width: 38px;
+    height: 38px;
+}
+.phone-button-text p{
+    font-size: 32px;
+}
+.social-svg-logos{
+    display: flex;
+    align-items: baseline;
+    gap: 29px;
+}
+/* Hero Section */
+.hero-content{
+    /* width: 1990px; */
+    height: 771px;
+    background-image: url(../images/Group\ 2.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-top: 11px;
+}
+.hero-content-text{
+    padding: 276px 132px 160px 1239px;
+    text-align: center;
+}
+.hero-content-text h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: #AB0505;
+}
+.hero-content-text p{
+    font-size: 32px;
+    font-weight: 200;
+    margin: 26px 0px 60px 0px;
+}
+.hero-content-text a{
+    font-size: 32px;
+    font-weight: 400;
+    width: 289px;
+    height: 82px;
+    background-color: #FF6B2C;
+    border-radius: 30px;
+    padding: 20px 66px;
+    color: white;
+}
+/* teste-of-food section */
+.teste-of-food h2{
+    text-align: center;
+    font-size: 64px;
+    margin: 77px 0px;
+}
+.test-of-food-contents{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 12px;
+    margin-bottom: 108px;
+}
+/* .salad-ice-cream{
+    width: 567px;
+} */
+.salad{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 59px;
+}
+.salad:hover{
+    background-color: #FF7F48;
+    border-radius: 5px;
+    padding: 15px;
+}
+.salad h4{
+    font-size: 48px;
+    font-weight: 700;
+}
+.salad p{
+    font-size: 32px;
+}
+.ice-cream{
+    display: flex;
+    gap: 15px;
+}
+.ice-cream h4{
+    font-size: 48px;
+    font-weight: 700;
+}
+.ice-cream p{
+    font-size: 32px;
+}
+.ice-cream:hover{
+    background-color: #FF7F48;
+    border-radius: 5px;
+    padding: 15px;
+}
+/* .cake-pasta{
+    width: 567px;
+} */
+.cake{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 59px;
+}
+.cake h4{
+    font-size: 48px;
+    font-weight: 700;
+}
+.cake p{
+    font-size: 32px;
+}
+.cake:hover{
+    background-color: #FF7F48;
+    border-radius: 5px;
+    padding: 15px;
+}
+.pasta{
+    display: flex;
+    gap: 15px;
+}
+.pasta h4{
+    font-size: 48px;
+    font-weight: 700;
+}
+.pasta p{
+    font-size: 32px;
+}
+.pasta:hover{
+    background-color: #FF7F48;
+    border-radius: 5px;
+    padding: 15px;
+}
+/* .burger-cookies{
+    width: 567px;
+} */
+.burger{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 59px;
+}
+.burger h4{
+    font-size: 48px;
+    font-weight: 700;
+}
+.burger p{
+    font-size: 32px;
+}
+.burger:hover{
+    background-color: #FF7F48;
+    border-radius: 5px;
+    padding: 15px;
+}
+.cookies{
+    display: flex;
+    gap: 15px;
+}
+.cookies h4{
+    font-size: 48px;
+    font-weight: 700;
+}
+.cookies p{
+    font-size: 32px;
+}
+.cookies:hover{
+    background-color: #FF7F48;
+    border-radius: 5px;
+    padding: 15px;
+}
+.teste-of-food a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    width: 163px;
+    height: 42px;
+    background-color: #FF6B2C;
+    border-radius: 30px;
+    padding: 20px 62px;
+    color: white;
+    margin: 0 auto;
+}
+.finishing-bar{
+    width: 741px;
+    height: 4px;
+    background-color: #cfc4c4;
+    margin: 0 auto;
+    margin-top: 39px;
+    margin-bottom: 33px;
+}
+/* Recipes image section */
+#recipes h2{
+    text-align: center;
+    margin: 23px 0 83px 0;
+    font-size: 64px;
+    font-weight: 400;
+}
+.recipes-img1{
+    display: flex;
+    gap: 0px;
+}
+.recipes-img2{
+    display: flex;
+    gap: 0px;
+}
+#recipes a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: 400;
+    width: 163px;
+    height: 42px;
+    background-color: #FF6B2C;
+    border-radius: 30px;
+    padding: 20px 62px;
+    color: white;
+    margin: 0 auto;
+    margin-top: 76px;
+    margin-bottom: 39px;
+}
+.finishing-bar-recipes{
+    width: 741px;
+    height: 4px;
+    background-color: #cfc4c4;
+    margin: 0 auto;
+    margin-top: 39px;
+    margin-bottom: 33px;
+}
+/* Blog Section */
+/* Blog Section */
+/* Blog Section */
+#blog h2{
+    font-size: 64px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 15px;
+}
+#blog img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+.blog-scroll-items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 133px;
+}
+.blog-main-content{
+    display: flex;
+}
+.blog-main-central-quote{
+    display: flex;
+    gap: 20px;
+}
+.blog-main-central-quote-text{
+    width: 978px;
+    height: 141px;
+}
+.blog-main-central-quote-text h4{
+    font-size: 48px;
+    font-weight: 400;
+}
+.blog-main-central-quote-text p{
+    font-size: 36px;
+}
+#blog a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: 400;
+    width: 163px;
+    height: 42px;
+    background-color: #FF6B2C;
+    border-radius: 30px;
+    padding: 20px 62px;
+    color: white;
+    margin: 0 auto;
+    margin-top: 107px;
+    margin-bottom: 190px;
+}
+/* Footer Section */
+/* Footer Section */
+/* Footer Section */
+footer{
+    background-color: #FF6624;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 162px;
+}
+.food img{
+    margin: 0;
+    padding: 0;
+    transform: rotate(8.37);
+    transform: translateX(-50%);
+}
+.food h2{
+    font-size: 128px;
+    font-weight: 700;
+    color: #AB0505;
+    margin-top: -80px;
+}
+.food p{
+    font-size: 36px;
+}
+.food h6{
+    font-size: 40px;
+    font-weight: 400px;
+    color: white;
+    margin: 55px 0 29px 0;
+}
+.social-svgs{
+    display: flex;
+    gap: 31px;
+    margin-bottom: 138px;
+}
+.home ul li a{
+    font-size: 36px;
+    font-weight: 400;
+    color: white;
+    line-height: 1.5;
+}
+.newsletter-box{
+    width: 460px;
+}
+.newsletter-box label{
+    display: block;
+    font-size: 40px;
+    color: white;
+    font-weight: 600;
+}
+.newsletter-box input{
+    width: 90%;
+    height: 62px;
+    background-color: #FF6624;
+    border-color: white;
+    border-style: solid;
+    border-width: 4px;
+    border-radius: 5px;
+    margin: 8px 0 45px 0;
+}
+.newsletter-box button{
+    display: block;
+    background-color: white;
+    font-size: 36px;
+    color: #FF6624;
+    border-radius: 10px;
+    padding: 6px 25px;
+    font-weight: 600;
+    border: none;
+}
+.newsletter .payment-options{
+    display: flex;
+    gap: 42px;
+    margin-top: 61px;
+}
